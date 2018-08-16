@@ -7,6 +7,7 @@ At the moment, there is no specific maven for ZeroPoint. You can  To add ZeroPoi
 Since mods are meant to be played with, making sure the player interface is easy to understand is crucial. Fundamentally, ZP measures rates in power per *second* instead of power per tick, because it's much easier to get a feel for how long a second is than how long a tick is. All code-side interactions will still be per-tick, but any player-facing information should be power per second.
 
 Almost all power systems have a distinct color, and ZeroPoint is no exception. I've designed ZP bar gui elements that you are free to use in your ZP-based project. For anything else that shows ZP, the color should be `#005A5A` or other colors appearing in the ZP bar.
+
 [Full ZP bar texture](http://bbkr.space/assets/zeropoint/zp_bar_full.png) | [Empty ZP bar texture](http://bbkr.space/assets/zeropoint/zp_bar_empty.png)
 
 ## Balancing
