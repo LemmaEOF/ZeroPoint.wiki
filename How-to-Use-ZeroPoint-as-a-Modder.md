@@ -19,9 +19,11 @@ While passive power gen can be convenient and helpful, it doesn't lead to a good
 
 Many tech mods have issues with this, especially ones like Environmental Tech and Draconic Evolution. Their systems are expensive, but they generate so much power that you never need to worry about it again. It just doesn't feel fun to grind to a payoff of having no more work to do.
 
-- Furnace fuels generate at most 30 ZP per fuel tick.
+- Furnace fuels generate at most 10 ZP per fuel tick.
 
-This doesn't mean that all solid-fueled generators can only generate at 600 ZP/s. This means that for any item where `TileEntityFurnace.isItemFuel(item)` returns true, the generator will generate a total of 30 ZP times the `TileEntityFurnace.getBurnTimes()` for that item, as fast or as slow as you'd like. No matter the generator, if it runs *exclusively* off solid fuel, it should generate exactly 48,000 ZP for a piece of coal.
+This doesn't mean that all solid-fueled generators can only generate at 200 ZP/s. This means that for any item where `TileEntityFurnace.isItemFuel(item)` returns true, the generator will generate a total of 10 ZP times the `TileEntityFurnace.getBurnTimes()` for that item, as fast or as slow as you'd like. No matter the generator, if it runs *exclusively* off solid fuel, it should generate exactly 16,000 ZP for a piece of coal.
+
+This might not seem like a lot of power, but that's exactly the point. As I mentioned, ticks aren't a good time unit for player understanding. It makes everything seem so much smaller than it really is. Use the 200 ZP/s figure instead of the 10 ZP/t figure, and it suddenly becomes a lot more clear how much power is being made.
 
 - No single block, machine, non-configurable multiblock, or item can hold more than 10,000,000 ZP, and nothing can produce or consume more than 200,000 ZP/s.
 
